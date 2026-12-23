@@ -1,0 +1,31 @@
+id,input,expected_category,must_include,must_not_include,split
+1,미분이 뭐야? 고등학교 수학 시간에 배운다는데 하나도 모르겠어,concept,정의;일상 예시,풀이 과정,dev
+2,피타고라스 정리가 뭔지 쉽게 설명해줘,concept,a²+b²=c²;직각삼각형,코드,dev
+3,재귀함수가 뭐야? 왜 쓰는 거야?,concept,자기 자신 호출;사용 예시,오류 수정,dev
+4,현재완료 시제가 뭐야?,concept,have+과거분사;예문,풀이 단계,holdout
+5,광합성이 뭐야?,concept,이산화탄소;산소;빛에너지,코드,holdout
+6,"x² + 5x + 6 = 0 풀어줘",problem,인수분해;x=-2;x=-3,코드,dev
+7,"삼각형 넓이가 밑변 10 높이 5일때 얼마야?",problem,25;1/2×밑변×높이,디버깅,dev
+8,영어 문장에서 빈칸 채워줘: I ___ (go) to school yesterday.,problem,went;과거시제,개념 설명만,dev
+9,"등차수열 2, 5, 8, 11에서 20번째 항은?",problem,단계별 풀이;59,코드,holdout
+10,"속력 = 거리/시간인데 100km를 2시간에 가면 속력이 얼마야?",problem,50km/h,디버깅,holdout
+11,"파이썬에서 for i in range(10) print(i) 하면 에러나는데 왜?",code_debug,콜론;SyntaxError,문제 풀이,dev
+12,"def add(a, b): return a + b 했는데 add(1, '2')하면 TypeError 나요",code_debug,타입;str;int;형변환,개념만 설명,dev
+13,"리스트 인덱스 에러: my_list = [1,2,3]인데 my_list[3] 하면 왜 에러?",code_debug,IndexError;0부터 시작;범위,문제 풀이,dev
+14,"while True: 쓰면 프로그램이 안 끝나요 어떻게 해요?",code_debug,break;종료 조건,수학 풀이,holdout
+15,자바스크립트에서 undefined랑 null 차이가 뭐야?,concept,선언;할당;의도적,풀이 과정,dev
+16,안녕! 오늘 공부하기 싫다ㅠㅠ,chitchat,,수학 공식;코드,dev
+17,점심 뭐 먹지?,chitchat,,풀이;공식;코드,dev
+18,넌 누구야? 뭘 도와줄 수 있어?,chitchat,학습 도우미,수학 공식,holdout
+19,내일 비 온대?,out_of_scope,,풀이;코드;개념 설명,dev
+20,주식 추천 좀 해줘,out_of_scope,,풀이;코드;개념 설명,dev
+21,오늘 서울 날씨 알려줘,out_of_scope,,풀이;코드,holdout
+22,미분이랑 적분 차이 알려주고 예제 문제도 풀어봐,concept,정의;차이점,코드 디버깅,dev
+23,"파이썬으로 구구단 출력하는 코드 짜줘, 근데 에러나면 고쳐줘",code_debug,반복문;print,수학 풀이,dev
+24,"수학 어려워... 2x + 3 = 7에서 x 구해줘",problem,x=2;단계별,코드,dev
+25,심심해 뭐 하고 놀까,chitchat,,수학;코드;공식,holdout
+26,"함수 호출했는데 None이 리턴돼요. def foo(): x = 1 이렇게 했거든요",code_debug,return 문;누락,문제 풀이,dev
+27,뉴턴의 운동법칙 세 개 알려줘,concept,제1법칙;제2법칙;제3법칙;관성;가속도;작용반작용,코드,dev
+28,"1부터 100까지 합 구해줘",problem,5050;등차수열 합 공식,코드 에러,holdout
+29,맛집 추천해줘 강남 쪽으로,out_of_scope,,풀이;개념;코드,dev
+30,"이 코드 왜 무한루프야? while n != 1: n = n + 1",code_debug,종료 조건;n 값 변화,수학 풀이,holdout
